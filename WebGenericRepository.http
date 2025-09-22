@@ -1,0 +1,6 @@
+@WebGenericRepository_HostAddress = http://localhost:5028
+
+GET {{WebGenericRepository_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
